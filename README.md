@@ -4,13 +4,13 @@
 
 ## Environment
 
-- **Language**: C++17
+- **Language**: C++20
 - **Compiler**: g++
 
 ## Run
 
 ```sh
-g++ -std=c++17 -O2 solution.cpp -o solution
+g++ -std=c++20 -O2 solution.cpp -o solution
 ./solution
 ```
 
