@@ -8,7 +8,7 @@ int main(){
     cin>>number;
 
     for(int i=2; i*i<=number; ++i){
-        if(number%i==0){
+        while(number%i==0){
             cout<<i<<'\n';
             number/=i;
         }
